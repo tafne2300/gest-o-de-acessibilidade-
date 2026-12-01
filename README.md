@@ -59,9 +59,9 @@ Este é um protótipo acadêmico. Os dados de exemplo são fictícios. Não cada
 
 ## Equipe
 
-- Nome do integrante 1
-- Nome do integrante 2
-- Nome do integrante 3
+- Nome do integrante Lara Tafne
+- Nome do integrante Sthefanny Lira
+- Nome do integrante Micaelle Medeiros
 
-**Professor(a):** nome do professor
-**Escola:** nome da escola
+**Professor(a):** Clebér
+**Escola:** SESI
