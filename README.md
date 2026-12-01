@@ -62,6 +62,8 @@ Este é um protótipo acadêmico. Os dados de exemplo são fictícios. Não cada
 - Nome do integrante Lara Tafne
 - Nome do integrante Sthefanny Lira
 - Nome do integrante Micaelle Medeiros
+- Nome do integrante Agatha Paz
+- Nome do integrante Julia Azevedo
 
 **Professor(a):** Clebér
 **Escola:** SESI
